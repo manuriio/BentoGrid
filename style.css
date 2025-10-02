@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F3C9E5;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 95px;
+}
+
+
+.duas{
+    display: grid;
+    grid-template-columns:2fr 0fr 3fr;
+    grid-template-rows: 2fr 10fr 2fr;
+    grid-row-gap: 22px;
+    grid-column-gap: 22px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+   
+}
+
+.tres{
+    display: grid;
+    grid-template-columns: 3fr 0fr 3fr;
+    grid-template-rows: 2fr 10fr 2fr;
+    grid-row-gap: 22px;
+    grid-column-gap: 22px;
+    margin-top: 10px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+
